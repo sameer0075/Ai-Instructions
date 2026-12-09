@@ -1,0 +1,22 @@
+# Realtor.com Market Evidence Record
+
+- Client / site:
+- Intended use: internal research | client draft | public publication (only after rights approval)
+- Research question:
+- Provider: Realtor.com Economic Research
+- Source data library URL: https://www.realtor.com/research/data/
+- Exact dataset/file URL or supplied filename:
+- Source access timestamp (UTC):
+- Dataset publication/update date:
+- Observation period (YYYY-MM / week ending):
+- Geography type and exact identifier (ZIP, county, CBSA etc.):
+- Original metric name / dictionary definition / unit:
+- Observed values (no invented statistics):
+- Transformations/calculation method:
+- Data gaps, coverage and historical revision caveats:
+- Comparison to IDX/MLS (different definitions explicitly noted):
+- Attribution to Realtor.com Economic Research + hyperlink included?:
+- Usage rights / publication approval: UNVERIFIED | APPROVED (attach evidence) | NOT PERMITTED
+- Proposed client-safe summary:
+- Specialty owner / reviewer:
+- Evidence / next validation steps:

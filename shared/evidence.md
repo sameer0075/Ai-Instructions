@@ -1,0 +1,2 @@
+# Evidence and Freshness
+Every material finding records page/source URL or tool record, observation date, claim, confidence (confirmed/probable/unverified), and freshness category (stable/site-dependent/volatile). MLS availability, prices, reviews, rankings and performance are volatile. Proposals based on stale facts must be marked and revalidated immediately before edits. Prefer direct observation; do not invent analytics, screenshots, permissions or schema. Use `../templates/finding.json` for output.

@@ -1,0 +1,4 @@
+# Internal linking
+List the existing pages, page types and the real relationships between places before suggesting links. Link to the dedicated area page when one exists. For listings, link to a page that shows them (a community or place page, or a page with a GGMS CRM saved search); don't hand-build IDX search addresses. Avoid duplicate anchors, thin doorway pages, orphaned communities, canonical conflicts and links to sold or expired listings. Propose the source page, target address, reason and whether you checked it; never invent a target page.
+
+**Template sites:** area pages and hubs link themselves through the shared lists (`../references/ggms-template/31-your-areas.md` → "Hubs and pages with pages inside them"); saved searches: `../references/ggms-template/20-crm-saved-searches.md`; a changed address makes a redirect by itself (`../references/ggms-template/04-approvals-and-live-saves.md` → "Changing a published post's address makes a redirect by itself").

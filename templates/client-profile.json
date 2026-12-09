@@ -1,0 +1,131 @@
+{
+  "schema_version": "2.0",
+  "account": {
+    "agency_id": null,
+    "verified_domain": null,
+    "organization_name": null,
+    "brokerage_name": null
+  },
+  "scope": {
+    "profile_level": "organization",
+    "office": null,
+    "team": null,
+    "agent": null
+  },
+  "business": {
+    "audiences": [],
+    "markets": [],
+    "specialties": [],
+    "approved_facts": [],
+    "claims_needing_verification": []
+  },
+  "brand_voice": {
+    "status": "draft",
+    "tone": [],
+    "examples": [],
+    "prohibited_claims": []
+  },
+  "website": {
+    "wordpress_mcp_verified": false,
+    "elementor_mcp_verified": false,
+    "browser_verified": false,
+    "observed_plugins": []
+  },
+  "buildout": {
+    "template_version": null,
+    "business_type": null,
+    "business_name": null,
+    "tagline": null,
+    "service_area": null,
+    "phone": null,
+    "text_number": null,
+    "email": null,
+    "office_address": null,
+    "office_hours": null,
+    "languages": [],
+    "brokerage": {
+      "name": null,
+      "license_number": null,
+      "licensed_in": [],
+      "mls_name": null
+    },
+    "online_profiles": {
+      "facebook": null,
+      "instagram": null,
+      "linkedin": null,
+      "youtube": null,
+      "tiktok": null,
+      "x": null,
+      "google_reviews": null,
+      "zillow": null,
+      "google_business_profile": null,
+      "realtor_com": null
+    },
+    "ideal_clients": [],
+    "service_areas": {
+      "counties": [],
+      "cities": [],
+      "neighborhoods": [],
+      "zip_codes": []
+    },
+    "specialties": [],
+    "goals": [],
+    "onboarding_stage": null,
+    "customizations": [],
+    "connections": {
+      "wordpress_mcp": null,
+      "elementor_mcp": null,
+      "browser_wp_admin": null,
+      "browser_crm": null,
+      "search_console": null,
+      "ga4": null,
+      "bing_webmaster": null,
+      "gtm": null,
+      "google_ads": null,
+      "microsoft_ads": null,
+      "meta": null,
+      "google_business_profile": null,
+      "registrar": null,
+      "crm_mcp": null,
+      "checked_at": null,
+      "last_read": {},
+      "ggms_access": {
+        "_note": "Per account: sent, confirmed or declined (70-performance.md → Give GGMS access)"
+      }
+    },
+    "crm_account": {
+      "agency_id": null,
+      "domain_id": null,
+      "crm_address": null,
+      "site_address": null,
+      "source": null,
+      "checked_at": null,
+      "_note": "Identifiers only, never a key or token: read at the connection check (02-connections.md). The API key printed next to these on the site is never stored."
+    },
+    "site_additions": [],
+    "declined_hints": [],
+    "baselines": [],
+    "photo_sources": [],
+    "monthly_reminder": null,
+    "migration": {
+      "old_site": null,
+      "same_domain": null,
+      "search_console_triage": null,
+      "inventory_approved": null,
+      "redirects_where": null,
+      "redirects_done": null,
+      "domain_switch_date": null,
+      "old_hosting_closed": null
+    },
+    "_note": "Site Settings on the live site is the source of truth for business facts (service_area mirrors its text field; service_areas is the planning breakdown); this section mirrors it for planning. If they differ, the site wins. Checklist progress is read live from Site Settings → Checklist, not stored here."
+  },
+  "approval": {
+    "status": "pending",
+    "approver": null,
+    "timestamp": null
+  },
+  "provenance": [],
+  "version": 1,
+  "last_updated": null,
+  "change_log": []
+}
